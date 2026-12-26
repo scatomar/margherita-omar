@@ -41,7 +41,7 @@ main.addEventListener('scroll',()=>{if(!pendingUpdate){pendingUpdate=true;reques
 window.addEventListener('resize',updateActive,{passive:true});
 updateActive();
 
-document.querySelector('#share').addEventListener('click',async()=>{const status=document.querySelector('#share-status');try{if(navigator.share){await navigator.share({title:'Margherita & Omar · 24 aprile 2027',text:'Sei invitato al nostro viaggio più bello… Apri l’invito e scorri con il dito.',url:location.href.split('#')[0]});}else{await navigator.clipboard.writeText(location.href.split('#')[0]);status.textContent='Link copiato!';}}catch(error){if(error.name!=='AbortError')status.textContent='Copia il link dalla barra degli indirizzi.';}});
+
 const openingTrack=document.querySelector('.opening-track');
 const stage=document.querySelector('.opening-stage');
 const letter=document.querySelector('.letter-card');
