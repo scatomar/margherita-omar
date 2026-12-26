@@ -1,0 +1,345 @@
+:root{color-scheme:light;--paper:#f7f3eb;--ink:#262a23;--gold:#b69d70;--soft:#69695d}*{box-sizing:border-box}html,body{margin:0;height:100%;background:#e7e4dd;color:var(--ink);font-family:Georgia,'Times New Roman',serif}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;color:inherit;cursor:pointer}main{width:min(100%,680px);height:100svh;margin:auto;overflow-y:auto;overflow-x:hidden;scroll-behavior:smooth;scrollbar-width:none;box-shadow:0 0 90px #483e291f}main::-webkit-scrollbar{display:none}.page{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;isolation:isolate;padding:65px 28px 95px}.cover{height:100svh;padding:0;overflow:hidden;background:#393029}.cover::before{content:'';position:absolute;inset:-20px;background:url('assets/barca.jpeg') center/cover;filter:blur(18px);opacity:.7;z-index:-1}.boat{display:block;width:100%;height:100%;object-fit:contain}.paper{background:var(--paper)}.paper::before{content:'';position:absolute;inset:0;z-index:-1;background:url('assets/invito.png') center/100% 100% no-repeat;clip-path:polygon(0 0,22% 0,22% 100%,0 100%,0 0,100% 0,100% 100%,82% 100%,82% 0);opacity:.78;pointer-events:none}.paper::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 3%,#f7f3ebc0 22%,var(--paper) 29%,var(--paper) 71%,#f7f3ebc0 78%,transparent 97%);pointer-events:none}.content{width:100%;max-width:490px;text-align:center;opacity:1;transition:opacity .65s ease,transform .65s ease}.js .page:not(.visible) .content{opacity:.65;transform:translateY(10px)}.eyebrow{font-size:12px;letter-spacing:3px;line-height:1.8;text-transform:uppercase;font-weight:normal;margin:0 0 24px}.names-art{width:min(100%,350px);aspect-ratio:656/230;position:relative;overflow:hidden;margin:0 auto 33px;mix-blend-mode:multiply}.names-art img{position:absolute;width:100%;height:auto;left:0;top:0;clip-path:inset(0 18% 80% 22%)}.date{font-size:clamp(25px,7vw,40px);letter-spacing:3px;margin:25px 0 16px;white-space:nowrap}.date span{color:var(--gold);margin:0 3px}.ornament{display:flex;align-items:center;justify-content:center;gap:14px;margin:20px auto;color:var(--gold);width:190px}.ornament::before,.ornament::after{content:'';height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold))}.ornament::after{transform:rotate(180deg)}.ornament span{font-size:29px;font-weight:normal}h1,h2{font-size:clamp(30px,8vw,43px);font-weight:normal;line-height:1.2;margin:26px 0 32px}.place{font-size:clamp(25px,6.2vw,34px);line-height:1.2;margin:24px 0 13px}.location{letter-spacing:3px;font-size:17px;margin:12px 0}.time{font-size:21px;letter-spacing:3px;margin:24px 0 28px}.soft{font-size:15px;color:var(--soft);line-height:1.65;margin:18px 0 26px}.button{display:inline-flex;justify-content:center;align-items:center;gap:20px;padding:14px 20px;margin-top:20px;border:1px solid #a99b82;border-radius:100px;background:#f7f3ebcc;font-size:14px;text-decoration:none;color:var(--ink);min-height:48px}.button:hover{background:#ede7db}.button span{font-size:18px;color:#786744}.next{position:absolute;bottom:max(46px,calc(env(safe-area-inset-bottom) + 35px));left:50%;transform:translateX(-50%);background:none;border:0;display:flex;align-items:center;gap:13px;font-size:11px;letter-spacing:1.4px;white-space:nowrap;min-height:44px}.next span{font-size:21px;color:var(--gold)}.cover-next{background:#f7f3ebf2;box-shadow:0 3px 22px #0003;border:1px solid #e5d7ba;border-radius:40px;padding:8px 18px;color:#353729;bottom:max(45px,calc(env(safe-area-inset-bottom) + 32px))}.cover-next span{animation:drift 2.3s infinite}@keyframes drift{50%{transform:translateY(4px)}}.icon{width:46px;height:46px;margin:0 auto 32px;color:#71694f}.message{font-size:clamp(17px,4.5vw,21px);line-height:1.75;margin:25px 0}.pending{font-size:13px;font-style:italic}.signature{font-size:clamp(24px,6vw,34px);font-style:italic;margin:27px 0 5px}.heart{font-size:35px;margin:2px;color:#635c46}.share{display:block;margin:17px auto 0;border:0;background:none;text-decoration:underline;text-underline-offset:5px;font-size:12px;min-height:40px}.share-status{font-size:12px;margin:2px;height:16px}.pagination{position:fixed;bottom:max(17px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;gap:2px;z-index:5;background:#f7f3ebdc;border-radius:30px;padding:2px 9px;box-shadow:0 1px 9px #5442280a}.pagination button{width:26px;height:24px;border:0;background:none;position:relative}.pagination button::after{content:'';position:absolute;width:5px;height:5px;border-radius:100%;background:#b1a995;top:10px;left:10px;transition:all .4s}.pagination button.active::after{background:#6c5b3e;transform:scale(1.5)}button:focus-visible,a:focus-visible{outline:2px solid #8f784c;outline-offset:4px}dialog{border:0;padding:0;width:min(94vw,560px);max-height:90svh;border-radius:8px;background:var(--paper)}dialog::backdrop{background:#252219cc}dialog img{width:100%;height:auto;display:block}.close{position:sticky;float:right;right:10px;top:10px;width:44px;height:44px;margin:10px 10px -54px 0;border:1px solid #ddd1bb;border-radius:50%;background:#fffcf4ee;font-size:27px;z-index:1}@media(max-height:700px){.page{padding-top:35px;padding-bottom:75px}.names-art{width:260px;margin-bottom:18px}.icon{margin-bottom:15px;width:34px;height:34px}h1,h2{font-size:30px;margin:18px 0 20px}.message{font-size:16px;margin:16px 0}.signature{margin:14px 0 2px}.ornament{margin:13px auto}.soft{margin:12px 0 18px}.button{margin-top:10px;padding:11px 18px}.next{bottom:34px}.eyebrow{margin-bottom:14px}}@media(prefers-reduced-motion:reduce){main{scroll-behavior:auto}.content{transition:none}.js .page:not(.visible) .content{opacity:1;transform:none}.cover-next span{animation:none}}@media(min-width:681px){.paper::before{opacity:.7}.boat{object-fit:contain}}
+
+/* Free, native touch scrolling between the original full-screen pages. */
+main{-webkit-overflow-scrolling:touch;touch-action:pan-y pinch-zoom;}
+.paper::before{-webkit-mask-image:linear-gradient(to bottom,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 12%,#000 88%,transparent);}
+/* Blend the enlarged lagoon cover into the floral paper over a wide area. */
+main{background:var(--paper);}
+.cover{background:var(--paper);}
+.cover::before{opacity:.85;filter:blur(22px);}
+.cover .boat{object-fit:contain;object-position:center 44%;transform:scale(1.1);transform-origin:center 44%;}
+.cover::after{content:"";position:absolute;inset:auto 0 0;height:clamp(250px,42svh,440px);background:linear-gradient(to bottom,transparent 0%,rgba(247,243,235,.08) 16%,rgba(247,243,235,.30) 36%,rgba(247,243,235,.65) 60%,rgba(247,243,235,.91) 82%,var(--paper) 100%);pointer-events:none;z-index:1;}
+.cover-next{z-index:2;bottom:max(125px,calc(env(safe-area-inset-bottom) + 110px));background:#f7f3ebdb;box-shadow:0 2px 14px #554a2814;}
+.cover + .paper{margin-top:-90px;background:transparent;}
+.cover + .paper::after{-webkit-mask-image:linear-gradient(to bottom,transparent,#000 100px);mask-image:linear-gradient(to bottom,transparent,#000 100px);}
+
+/* The envelope and its letter follow the same native scroll as the invitation. */
+.opening-track{position:relative;height:100svh;}
+.opening-stage{position:sticky;top:0;height:100svh;overflow:hidden;background:var(--paper);isolation:isolate;}
+.letter-window{position:absolute;inset:0;z-index:2;}
+.letter-card{position:absolute;inset:0;transform-origin:center top;will-change:transform,opacity;}
+.letter-card .cover{position:absolute;inset:0;margin:0;}
+.opening-title,.envelope-piece,.opening-hint{display:none;}
+.envelope-enabled .opening-track{height:260svh;}
+.envelope-enabled .opening-title {
+  display: block;
+  position: absolute;
+  top: 12%;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  font: clamp(30px, 8vw, 46px)/1.1 'Pinyon Invitation', 'Brush Script MT', cursive;
+  color: #77664d;
+  z-index: 5;
+}
+.guest-name-line {
+  display: block;
+  width: min(46vw, 220px);
+  height: clamp(18px, 4svh, 36px);
+  margin: 0 auto;
+  border-bottom: 1px solid #aa987b8c;
+}
+.envelope-enabled .envelope-piece{display:block;position:absolute;left:50%;top:58%;width:min(84%,450px);aspect-ratio:1.6;transform:translate(-50%,-50%) translateY(var(--envelope-drop,0px));pointer-events:none;}
+.opening-stage {
+  --paper-grain:
+    repeating-linear-gradient(119deg, transparent 0 2px, #80654609 2.4px, transparent 3.1px 5px),
+    repeating-linear-gradient(24deg, transparent 0 1px, #fffdfa35 1.4px, transparent 2px 6px);
+}
+.envelope-back {
+  z-index: 1;
+  border: 1px solid #c8b79e;
+  border-radius: 6px;
+  background: var(--paper-grain), linear-gradient(155deg, #f4ead8, #e0d0b6 70%, #cbb99d);
+  box-shadow: 0 13px 28px -5px #5e462e55, 0 3px 7px #684a3526;
+}
+.envelope-front { z-index: 4; }
+.envelope-fold {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  clip-path: polygon(0 0, 50% 47%, 100% 0, 100% 100%, 0 100%);
+  background:
+    var(--paper-grain),
+    linear-gradient(34deg, #eee0cb 49.5%, #b5987252 50%, transparent 50.7%),
+    linear-gradient(-34deg, #f4e8d5 49.5%, #ad916c49 50%, transparent 50.7%),
+    #e8dac3;
+  box-shadow: inset 1px 0 #fff9ebaf, inset -1px -1px #b19a7775;
+}
+.envelope-fold::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 10%, #71543832, transparent 68%),
+    linear-gradient(180deg, transparent 65%, #94764e22);
+}
+.envelope-address{position:absolute;left:3%;right:3%;top:61%;margin:0;text-align:center;color:#625843;font-family:'Snell Roundhand','Apple Chancery','URW Chancery L','Brush Script MT',cursive;font-style:italic;font-size:clamp(26px,7vw,39px);line-height:1.15;}
+.envelope-address span{display:block;font-size:.58em;margin-bottom:3px;}
+.envelope-flap-wrap{z-index:5;perspective:900px;}
+.envelope-flap {
+  position: absolute;
+  inset: 0;
+  transform-origin: center top;
+  backface-visibility: visible;
+  clip-path: polygon(0 0, 100% 0, 52% 57%, 50% 58%, 48% 57%);
+  border-radius: 6px;
+  background: var(--paper-grain), linear-gradient(180deg, #c0a682 0%, #fff8e9 1%, #f8eedb 24%, #e8d8bc 55%, #c6ad88 58%);
+  will-change: transform;
+}
+.envelope-flap::after {
+  content: '';
+  position: absolute;
+  inset: 1px 3px 0;
+  clip-path: polygon(0 0, 100% 0, 50% 57%);
+  background: linear-gradient(157deg, #fffaf163, transparent 56%, #fdf2d820);
+}
+.envelope-enabled .opening-hint{display:flex;position:absolute;bottom:max(12%,calc(env(safe-area-inset-bottom) + 45px));left:50%;transform:translateX(-50%);align-items:center;gap:12px;z-index:6;min-height:44px;padding:10px 16px;background:transparent;border:0;color:#8c7b5c;font-size:11px;letter-spacing:1.6px;white-space:nowrap;}
+.opening-hint span{font-size:20px;animation:drift 2.5s ease-in-out infinite;}
+.envelope-enabled .letter-card{opacity:0;transform:translateY(45svh) scale(.63);}
+.envelope-enabled .letter-window{clip-path:inset(0 0 30% 0);will-change:clip-path;}
+.envelope-enabled .pagination{opacity:0;transition:opacity .4s;}
+.envelope-enabled.envelope-open .pagination{opacity:1;}
+.opening-track + .paper{margin-top:-90px;background:transparent;}
+.opening-track + .paper::after{-webkit-mask-image:linear-gradient(to bottom,transparent,#000 100px);mask-image:linear-gradient(to bottom,transparent,#000 100px);}
+.envelope-enabled .cover-next{opacity:0;pointer-events:none;}
+.envelope-open .cover-next{opacity:1;pointer-events:auto;transition:opacity .4s;}
+@media(prefers-reduced-motion:reduce){.opening-hint span{animation:none;}.envelope-enabled .opening-track{height:180svh;}.envelope-enabled .letter-card{transform:none;}.envelope-enabled .letter-window{clip-path:none;}.envelope-enabled .pagination,.envelope-open .cover-next{transition:none;}}
+@font-face{font-family:'Pinyon Invitation';src:url('assets/PinyonScript-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap;}
+.couple-names{font-family:'Pinyon Invitation','Snell Roundhand','Apple Chancery',cursive;font-size:clamp(52px,17.5vw,78px);font-style:normal;font-weight:400;line-height:1.07;letter-spacing:0;color:#29291f;margin:0 auto 35px;overflow:visible;}
+.couple-names .name{display:block;white-space:nowrap;}
+.couple-names .names-and{display:block;font-family:'Pinyon Invitation',cursive;font-size:.47em;line-height:1.1;margin:7px 0 3px;color:#9e8962;}
+@media(max-height:700px){.couple-names{font-size:clamp(48px,16vw,65px);margin-bottom:23px;line-height:1;}.couple-names .names-and{margin:5px 0 1px;}}
+/* Fuller florals and coordinated watercolor vignettes. */
+.paper::before{opacity:1;}
+.paper::after{background:linear-gradient(90deg,transparent 0%,transparent 12%,rgba(247,243,235,.12) 22%,var(--paper) 31%,var(--paper) 69%,rgba(247,243,235,.12) 82%,transparent 92%,transparent 100%);}
+.paper .content{position:relative;z-index:1;}
+.floral-overlap{position:absolute;width:clamp(145px,43vw,235px);height:auto;z-index:0;pointer-events:none;opacity:1;}
+.floral-overlap.bottom-left{left:-38px;bottom:8%;transform:rotate(-10deg);}
+.floral-overlap.top-right{right:-38px;top:4%;transform:rotate(172deg);}
+.watercolor-art{display:block;width:min(88%,300px);height:clamp(145px,22svh,195px);object-fit:contain;margin:-12px auto 13px;}
+#cerimonia h1,#ricevimento h2{margin-bottom:21px;}
+#cerimonia .place,#ricevimento .place{margin-top:10px;}
+.cover::before{opacity:1;filter:blur(17px);}
+.cover::after{height:clamp(205px,34svh,360px);background:linear-gradient(to bottom,transparent 0%,rgba(247,243,235,.03) 18%,rgba(247,243,235,.13) 39%,rgba(247,243,235,.43) 63%,rgba(247,243,235,.79) 83%,var(--paper) 100%);}
+@media(max-height:700px){.watercolor-art{height:clamp(105px,19svh,135px);margin:-9px auto 9px;width:min(80%,255px);}#cerimonia h1,#ricevimento h2{margin-bottom:15px;}.floral-overlap{width:145px;}.floral-overlap.bottom-left{bottom:7%;}.floral-overlap.top-right{top:2%;}}
+/* Florals overlap both edges of every page; sunset washes continue through the invitation. */
+.floral-overlap{width:clamp(160px,48vw,255px);z-index:0;}
+.floral-overlap.upper-right{right:-28px;top:6%;transform:rotate(172deg);}
+.floral-overlap.lower-left{left:-27px;bottom:5%;transform:rotate(-9deg);}
+.sunset-edge{position:absolute;top:0;bottom:0;width:24%;z-index:-1;pointer-events:none;background-image:linear-gradient(to bottom,var(--paper) 0%,transparent 19%,transparent 77%,var(--paper) 100%),url('assets/barca.jpeg');background-size:100% 100%,auto 155%;background-repeat:no-repeat;filter:saturate(1.25);opacity:.56;}
+.sunset-edge-left{left:0;background-position:center,left 26%;-webkit-mask-image:linear-gradient(to right,#000,transparent);mask-image:linear-gradient(to right,#000,transparent);}
+.sunset-edge-right{right:0;background-position:center,right 26%;-webkit-mask-image:linear-gradient(to left,#000,transparent);mask-image:linear-gradient(to left,#000,transparent);}
+.paper::before{z-index:0;filter:saturate(1.13);}
+.paper::after{z-index:0;background:linear-gradient(90deg,transparent 0%,transparent 12%,rgba(247,243,235,.05) 22%,var(--paper) 31%,var(--paper) 69%,rgba(247,243,235,.05) 82%,transparent 92%,transparent 100%);}
+.floral-overlap{z-index:1;}
+.paper .content,.paper .next{z-index:2;}
+.cover::before{filter:blur(17px) saturate(1.18);}
+@media(max-height:700px){.floral-overlap{width:155px;}.floral-overlap.upper-right{top:2%;right:-25px;}.floral-overlap.lower-left{bottom:4%;left:-27px;}}
+/* Natural transparent flower edges replace the document-image strips and their hard cuts. */
+body{background:var(--paper);}
+.paper{background:transparent;}
+.paper::before{background:none;clip-path:none;filter:none;}
+.paper::after{background:none;}
+.floral-overlap.middle-left{left:-62px;top:27%;width:clamp(155px,49vw,235px);transform:rotate(5deg);}
+.floral-overlap.middle-right{right:-64px;bottom:19%;width:clamp(155px,49vw,235px);transform:rotate(183deg);}
+.floral-overlap.upper-right{right:-23px;}
+.floral-overlap.lower-left{left:-24px;}
+.paper .content{text-shadow:0 0 7px var(--paper),0 0 3px var(--paper);}
+.sunset-edge{width:29%;filter:saturate(1.2) blur(1px);opacity:.5;}
+.sunset-edge-left{-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 8%,#000 18%,transparent 100%);mask-image:linear-gradient(to right,transparent 0%,#000 8%,#000 18%,transparent 100%);}
+.sunset-edge-right{-webkit-mask-image:linear-gradient(to left,transparent 0%,#000 8%,#000 18%,transparent 100%);mask-image:linear-gradient(to left,transparent 0%,#000 8%,#000 18%,transparent 100%);}
+.watercolor-art{width:min(98%,365px);height:clamp(175px,26svh,235px);opacity:.22;filter:saturate(.72) contrast(.9);margin:-12px auto 13px;}
+@media(max-height:700px){.watercolor-art{width:min(95%,310px);height:clamp(125px,23svh,165px);}.floral-overlap.middle-left{left:-57px;top:24%;width:160px;}.floral-overlap.middle-right{right:-57px;bottom:18%;width:160px;}}
+/* A wider clear paper center, fuller trailing botanicals and slightly stronger watercolors. */
+.sunset-edge{width:21%;}
+.paper { --paper: #fffdf9; }
+.paper::after {
+  background:
+    radial-gradient(ellipse at 68% 30%, #efcdd014, transparent 70%),
+    radial-gradient(ellipse at 28% 78%, #f5cb9220, transparent 72%),
+    linear-gradient(180deg, #fffdf919, #fffdf980 53%, #fffdf926);
+}
+.floral-overlap{width:clamp(155px,44vw,235px);}
+.floral-overlap.upper-right{right:-35px;}
+.floral-overlap.lower-left{left:-35px;}
+.floral-overlap.middle-left{left:-64px;width:clamp(145px,43vw,210px);}
+.floral-overlap.middle-right{right:-65px;width:clamp(145px,43vw,210px);}
+.floral-garland{position:absolute;top:12%;height:72%;width:35%;object-fit:contain;pointer-events:none;z-index:1;}
+.garland-left{left:-5%;transform:rotate(-6deg);}
+.garland-right{right:-5%;transform:rotate(174deg);}
+.watercolor-art{opacity:.36;filter:saturate(.82) contrast(.94);}
+.airplane-art{height:clamp(105px,15svh,145px);width:min(88%,330px);margin:-8px auto 12px;}
+#regalo .message{margin:17px 0;}
+#regalo .signature{margin-top:18px;}
+@media(max-height:700px){.floral-garland{height:75%;width:34%;top:10%;}.floral-overlap.upper-right{right:-35px;}.floral-overlap.lower-left{left:-35px;}.floral-overlap.middle-left{left:-62px;}.floral-overlap.middle-right{right:-62px;}.airplane-art{height:90px;margin:-5px auto 8px;}#regalo .message{margin:12px 0;}#regalo .signature{margin-top:13px;}}
+/* Keep the trailing garlands long without stretching their flowers. */
+.floral-garland{height:72svh;width:auto;top:12%;object-fit:contain;}
+.garland-left{left:calc(30px - 18svh);}
+.garland-right{right:calc(30px - 18svh);}
+@media(max-height:700px){.floral-garland{height:74svh;width:auto;top:10%;}}
+/* Keep the fuller floral frame close to the paper edges. */
+.floral-overlap{width:clamp(112px,33vw,180px);}
+.floral-overlap.upper-right{right:-27px;top:7%;}
+.floral-overlap.lower-left{left:-27px;bottom:6%;}
+.floral-garland{height:58svh;width:auto;top:20%;}
+.garland-left{left:calc(15px - 16svh);transform:rotate(-3deg);}
+.garland-right{right:calc(15px - 16svh);transform:rotate(177deg);}
+@media(max-height:700px){.floral-overlap{width:112px;}.floral-overlap.upper-right{right:-26px;top:5%;}.floral-overlap.lower-left{left:-26px;bottom:5%;}.floral-garland{height:60svh;width:auto;top:18%;}}
+
+/* A soft watercolor envelope fills the confirmation page. */
+.rsvp-art{height:clamp(150px,23svh,210px);width:min(90%,330px);margin:0 auto 12px;opacity:.42;}
+#conferma .eyebrow{margin-bottom:16px;}
+#conferma h2{margin-top:18px;margin-bottom:24px;}
+@media(max-height:700px){.rsvp-art{height:clamp(105px,18svh,135px);width:min(85%,280px);margin-bottom:8px;}#conferma h2{margin:14px 0 18px;}}
+
+/* Blue watercolor sprigs tuck into the existing floral corners. */
+.delphinium-border {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+.delphinium-border::before,
+.delphinium-border::after {
+  content: '';
+  position: absolute;
+  width: clamp(59px, 16vw, 108px);
+  aspect-ratio: 2 / 3;
+  background: url('assets/delphinium-azzurro.png') center / contain no-repeat;
+}
+.delphinium-border::before {
+  top: 17%;
+  right: -9px;
+  transform: rotate(198deg);
+}
+.delphinium-border::after {
+  bottom: 13%;
+  left: -9px;
+  transform: rotate(19deg);
+}
+.illustrated-card { position: relative; container-type: inline-size; }
+.illustrated-card .delphinium-border::before {
+  top: 11%;
+  left: -6px;
+  right: auto;
+  transform: rotate(158deg);
+}
+.illustrated-card .delphinium-border::after {
+  bottom: 15%;
+  right: -6px;
+  left: auto;
+  transform: rotate(-20deg);
+}
+.illustrated-card .delphinium-border { z-index: 0; }
+
+/* Add smaller clusters along the sides between the corner bouquets. */
+.delphinium-border {
+  --side-sprig: clamp(46px, 11vw, 80px);
+  background:
+    url('assets/delphinium-azzurro.png') left -12px top 37% / var(--side-sprig) auto no-repeat,
+    url('assets/delphinium-azzurro.png') right -12px bottom 34% / var(--side-sprig) auto no-repeat;
+}
+.illustrated-card .delphinium-border {
+  --side-sprig: clamp(38px, 9vw, 66px);
+  background-position: left -14px top 48%, right -14px bottom 41%;
+}
+.illustrated-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, #ffffff40, #ffffff0f 78%);
+  mix-blend-mode: multiply;
+}
+/* Keep the wax on the upper flap, well clear of the address. */
+.wax-seal {
+  position: absolute;
+  left: 50%;
+  top: 39%;
+  width: min(13%, 54px);
+  height: auto;
+  transform: translate(-50%, -50%) rotate(-7deg);
+  filter: drop-shadow(0 2px 2px #60343252);
+  opacity: var(--wax-opacity, 1);
+}
+
+/* Let the watercolor washes blend into the paper while keeping their fine details. */
+.paper .watercolor-art {
+  width: min(76%, 290px);
+  height: clamp(100px, 18svh, 145px);
+  margin: 2px auto 10px;
+  opacity: .96;
+  mix-blend-mode: multiply;
+  filter: saturate(.72);
+  mask-image: radial-gradient(ellipse at center, #000 56%, #000c 73%, transparent 98%);
+}
+.paper .rsvp-art,
+.paper .airplane-art {
+  height: clamp(90px, 16svh, 140px);
+}
+@media (max-height: 700px) {
+  .paper .watercolor-art {
+    height: clamp(82px, 17svh, 116px);
+    margin-block: 0 10px;
+  }
+}
+/* Replace the old printed reply line in the illustrated card. */
+.illustrated-rsvp {
+  position: absolute;
+  z-index: 1;
+  top: 75.9%;
+  left: 32.5%;
+  width: 43%;
+  height: 3.7%;
+  display: grid;
+  align-content: center;
+  display: block;
+  padding: .37cqw .55cqw 0;
+  background: #f4eee6;
+  color: #24211f;
+  font: bold 1.95cqw / 1.5 Georgia, 'Times New Roman', serif;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+/* Keep the reveal spacious, then bring the following sections closer together. */
+.paper:not(#data) {
+  min-height: 84svh;
+  padding-block: 36px 86px;
+}
+.paper:not(#data) .eyebrow { margin-bottom: 12px; }
+.paper:not(#data) .ornament { margin-block: 12px; }
+.paper:not(#data) .next { bottom: 30px; }
+#data { padding-top: clamp(85px, 13svh, 135px); }
+#data .couple-names { margin-bottom: 20px; }
+@media (max-height: 700px) {
+  .paper:not(#data) { padding-block: 28px 76px; }
+  .paper:not(#data) .next { bottom: 24px; }
+  #data { padding-top: 65px; }
+}
+.paper .suitcase-art {
+  width: min(45%, 148px);
+  height: clamp(58px, 11svh, 90px);
+  margin: 0 auto 8px;
+}
+#gift-title { margin-top: 8px; }
+.illustrated-suitcase {
+  position: absolute;
+  z-index: 1;
+  top: 81.15%;
+  left: 21.65%;
+  width: 7.6%;
+  height: 4.65%;
+  background: #f5eee4 url('assets/acquerello-valigia.png') center / 100% auto no-repeat;
+}
+/* Hide the writing line once a guest name has been entered in index.html. */
+.guest-name-line:not(:empty) {
+  height: auto;
+  min-height: clamp(18px, 4svh, 36px);
+  width: min(80%, 460px);
+  overflow-wrap: anywhere;
+  font-size: .79em;
+  line-height: 1.15;
+  border-bottom: 0;
+}
