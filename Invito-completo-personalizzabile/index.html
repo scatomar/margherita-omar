@@ -28,7 +28,7 @@
       </div></div>
       <div class="envelope-front envelope-piece">
         <div class="envelope-fold" aria-hidden="true"></div>
-        <p class="envelope-address"><span>da</span>Margherita e Omar</p>
+        <p class="envelope-address" id="destinatario-busta"><span>da</span>Margherita e Omar</p>
       </div>
       <div class="envelope-flap-wrap envelope-piece" aria-hidden="true"><div class="envelope-flap"></div>
         <img class="wax-seal" src="assets/sigillo-ceralacca.png" alt="">
@@ -145,5 +145,5 @@
 <script src="app.js?v=19"></script>
 <script>
 (()=>{const p=new URLSearchParams(location.search);const nome=p.get('nome');const id=p.get('id');if(nome)document.querySelector('.guest-name-line').textContent=nome;const b=document.getElementById('rsvp-personale');if(b&&id&&/^[a-f0-9-]{36}$/i.test(id)){b.href='https://script.google.com/macros/s/AKfycbwyZ1JeWsQn_-m2pTZYs2e7nJntfEl1MNl3-mwMYGCBLQodqfXv6VRiW5LWTIZvyKmh/exec?id='+encodeURIComponent(id);b.hidden=false;}})();
-</script><script>const finale=document.getElementById('rsvp-finale');const codice=new URLSearchParams(location.search).get('id');if(codice&&/^[a-f0-9-]{36}$/i.test(codice)){finale.href='https://script.google.com/macros/s/AKfycbwyZ1JeWsQn_-m2pTZYs2e7nJntfEl1MNl3-mwMYGCBLQodqfXv6VRiW5LWTIZvyKmh/exec?id='+encodeURIComponent(codice)}else{finale.remove()}</script></body>
+</script><script>const finale=document.getElementById('rsvp-finale');const codice=new URLSearchParams(location.search).get('id');if(codice&&/^[a-f0-9-]{36}$/i.test(codice)){finale.href='https://script.google.com/macros/s/AKfycbwyZ1JeWsQn_-m2pTZYs2e7nJntfEl1MNl3-mwMYGCBLQodqfXv6VRiW5LWTIZvyKmh/exec?id='+encodeURIComponent(codice)}else{finale.remove()}</script><script>(()=>{const n=new URLSearchParams(location.search).get('nome');if(n){const a=document.getElementById('destinatario-busta');a.replaceChildren();const l=document.createElement('span');l.textContent='Per:';a.append(l,document.createTextNode(n));a.style.fontSize='clamp(19px,5vw,32px)';a.style.overflowWrap='anywhere';const g=document.querySelector('.guest-name-line');if(g)g.style.display='none';}})();</script></body>
 </html>
