@@ -106,7 +106,7 @@
       <p class="eyebrow">Un giorno da condividere</p>
       <h2 id="rsvp-title">Ti aspettiamo</h2>
       <div class="ornament" aria-hidden="true"><span>♡</span></div>
-      <p class="message">È gradita gentile conferma entro il 31 marzo 2027</p>
+      <p class="message">È gradita gentile conferma entro il 31 marzo 2027</p><a class="button" id="rsvp-personale" hidden target="_blank" rel="noopener noreferrer">Conferma partecipazione e allergeni</a>
     </div>
     <button class="next" data-next="5">Il regalo <span aria-hidden="true">↓</span></button>
   </section>
@@ -143,5 +143,7 @@
 </nav>
 
 <script src="app.js?v=19"></script>
-</body>
+<script>
+(()=>{const p=new URLSearchParams(location.search);const nome=p.get('nome');const id=p.get('id');if(nome)document.querySelector('.guest-name-line').textContent=nome;const b=document.getElementById('rsvp-personale');if(b&&id&&/^[a-f0-9-]{36}$/i.test(id)){b.href='https://script.google.com/macros/s/AKfycbwyZ1JeWsQn_-m2pTZYs2e7nJntfEl1MNl3-mwMYGCBLQodqfXv6VRiW5LWTIZvyKmh/exec?id='+encodeURIComponent(id);b.hidden=false;}})();
+</script></body>
 </html>
