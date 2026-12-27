@@ -125,7 +125,7 @@
       <img class="watercolor-art suitcase-art" src="assets/acquerello-valigia.png" alt="Valigia avorio con un nastro e un fiore azzurro" width="1536" height="1024" decoding="async">
       <p class="message">Il regalo più bello sarà avervi accanto nel giorno del nostro sì. Se desiderate accompagnarci anche nell’inizio di questa nuova avventura, potrete contribuire alla realizzazione dei nostri sogni.</p>
       <p class="soft">Margherita Dotto e Omar Scatamburlo<br><span id="iban">IT73R0306936183100000017179</span></p><button class="button" id="copy-iban">Copia IBAN</button><p id="iban-status" role="status"></p>
-      <p class="signature">Margherita & Omar</p>
+      <a class="button" id="rsvp-finale" style="display:inline-block;margin:12px auto;background:#536b60;color:white" target="_blank" rel="noopener noreferrer">Conferma partecipazione e allergeni</a><p class="signature">Margherita & Omar</p>
       <p class="heart" aria-hidden="true">♡</p>
       
 
@@ -145,5 +145,5 @@
 <script src="app.js?v=19"></script>
 <script>
 (()=>{const p=new URLSearchParams(location.search);const nome=p.get('nome');const id=p.get('id');if(nome)document.querySelector('.guest-name-line').textContent=nome;const b=document.getElementById('rsvp-personale');if(b&&id&&/^[a-f0-9-]{36}$/i.test(id)){b.href='https://script.google.com/macros/s/AKfycbwyZ1JeWsQn_-m2pTZYs2e7nJntfEl1MNl3-mwMYGCBLQodqfXv6VRiW5LWTIZvyKmh/exec?id='+encodeURIComponent(id);b.hidden=false;}})();
-</script></body>
+</script><script>const finale=document.getElementById('rsvp-finale');const codice=new URLSearchParams(location.search).get('id');if(codice&&/^[a-f0-9-]{36}$/i.test(codice)){finale.href='https://script.google.com/macros/s/AKfycbwyZ1JeWsQn_-m2pTZYs2e7nJntfEl1MNl3-mwMYGCBLQodqfXv6VRiW5LWTIZvyKmh/exec?id='+encodeURIComponent(codice)}else{finale.remove()}</script></body>
 </html>
